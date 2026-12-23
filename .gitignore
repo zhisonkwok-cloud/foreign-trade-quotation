@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/schemas/
+test-output/
+
+# Local data and exports — never commit business data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.hyj.json
+*.xlsx
+*.xls
+*.docx
+*.pdf
+backups/
+output/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/

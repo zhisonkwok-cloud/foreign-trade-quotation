@@ -1,0 +1,47 @@
+{
+  "name": "foreign-trade-quotation",
+  "version": "2.0.0-beta.7",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5179 --strictPort",
+    "build": "tsc && vite build",
+    "build:single": "tsc && vite build --config vite.singlefile.config.ts",
+    "preview": "vite preview --host 127.0.0.1 --port 5179 --strictPort",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "test": "node --import tsx --test scripts/v2-*.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.3.0",
+    "@tauri-apps/api": "2.11.1",
+    "@tauri-apps/plugin-fs": "2.5.1",
+    "@tauri-apps/plugin-sql": "2.4.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "docx": "9.5.1",
+    "exceljs": "^4.4.0",
+    "fastify": "^5.12.5",
+    "jszip": "3.10.1",
+    "lucide-react": "^0.468.0",
+    "pdfjs-dist": "4.10.38",
+    "pdfmake": "0.2.20",
+    "pg": "^8.23.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "xlsx": "^0.18.5",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4",
+    "@types/node": "^26.6.3",
+    "@types/pdfmake": "0.2.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.23.15",
+    "vite-plugin-singlefile": "^2.3.3"
+  },
+  "license": "MIT",
+  "description": "Offline desktop app for foreign-trade quotations, PI, commercial invoices and bilingual packing lists (PDF / Word / Excel)."
+}
