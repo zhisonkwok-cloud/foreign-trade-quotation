@@ -1,0 +1,96 @@
+{
+  "customers": [
+    {
+      "id": "demo-buyer",
+      "company": "DEMO Buyer Company",
+      "country": "TEST Country",
+      "contact": "Demo Buyer",
+      "email": "buyer@example.com",
+      "phone": "",
+      "forwarder": "",
+      "address": "DEMO address",
+      "owner": "Demo Sales"
+    }
+  ],
+  "products": [],
+  "quotes": [
+    {
+      "id": "demo-quote",
+      "quoteNo": "DEMO-QT-0001",
+      "piNo": "",
+      "type": "Product Quote",
+      "status": "Draft",
+      "customerId": "demo-buyer",
+      "customerSnapshot": {
+        "id": "demo-buyer",
+        "company": "DEMO Buyer Company",
+        "country": "TEST Country",
+        "contact": "Demo Buyer",
+        "email": "buyer@example.com",
+        "phone": "",
+        "forwarder": "",
+        "address": "DEMO address",
+        "owner": "Demo Sales"
+      },
+      "owner": "Demo Sales",
+      "tradeTerm": "FOB",
+      "paymentTerm": "50% deposit by T/T, balance before shipment",
+      "validUntil": "2026-12-31",
+      "freight": 25,
+      "discount": -100,
+      "currency": "EUR",
+      "language": "en",
+      "productionLeadTime": "15 days",
+      "quotationCondition": "DEMO",
+      "remark": "DEMO DATA",
+      "profileId": "demo-profile",
+      "profileSnapshot": {
+        "id": "demo-profile",
+        "name": "DEMO Profile",
+        "companyName": "DEMO Seller Company",
+        "companyNameZh": "示例公司",
+        "logoDataUrl": "",
+        "website": "https://example.com",
+        "address": "DEMO address",
+        "contactName": "Demo Sales",
+        "email": "sales@example.com",
+        "phone": "",
+        "beneficiary": "DEMO Seller Company",
+        "bankName": "DEMO BANK",
+        "bankAddress": "DEMO",
+        "swiftCode": "DEMOXXXX",
+        "accountNo": "DEMO-0000",
+        "currency": "EUR",
+        "paymentNote": "DEMO ONLY"
+      },
+      "lines": [
+        {
+          "id": "demo-line-1",
+          "description": "Decorative wall panel",
+          "descriptionZh": "装饰墙板",
+          "specification": "2800 x 1220 x 5mm",
+          "quantity": 100,
+          "unit": "PCS",
+          "unitPrice": 2.5,
+          "images": [
+            {
+              "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+              "fileName": "demo-1.png",
+              "mimeType": "image/png"
+            }
+          ]
+        },
+        {
+          "id": "demo-line-2",
+          "description": "Wooden pallet packaging",
+          "descriptionZh": "木托包装",
+          "specification": "Customization",
+          "quantity": 100,
+          "unit": "pcs",
+          "unitPrice": 0,
+          "images": []
+        }
+      ]
+    }
+  ]
+}
